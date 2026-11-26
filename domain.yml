@@ -1,0 +1,31 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - bot_challenge
+  # news-style intents
+  - ask_news
+  - ask_kannada_news
+  - ask_sports_news
+  - ask_business_news
+  - ask_technology_news
+  # fallback for "who is elon musk", "virat kohli", etc.
+  - ask_general_question
+
+actions:
+  - action_smart_query_handler
+
+responses:
+  utter_greet:
+    - text: "ಹಲೋ! ನಿಮಗೆ ಹೇಗೆ ಸಹಾಯ ಮಾಡಲಿ?"
+
+  utter_goodbye:
+    - text: "ವಿದಾಯ! ಮತ್ತೆ ಭೇಟಿ ಆಗೋಣ."
+
+  utter_iamabot:
+    - text: "ನಾನು ರಾಸಾ ಆಧಾರಿತ ಕನ್ನಡ ಚಾಟ್‌ಬಾಟ್ 🤖"
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

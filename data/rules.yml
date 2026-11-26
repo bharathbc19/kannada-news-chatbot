@@ -1,0 +1,37 @@
+version: "3.1"
+
+rules:
+  - rule: answer general news
+    steps:
+      - intent: ask_news
+      - action: action_smart_query_handler
+
+  - rule: answer kannada news
+    steps:
+      - intent: ask_kannada_news
+      - action: action_smart_query_handler
+
+  - rule: answer sports news
+    steps:
+      - intent: ask_sports_news
+      - action: action_smart_query_handler
+
+  - rule: answer business news
+    steps:
+      - intent: ask_business_news
+      - action: action_smart_query_handler
+
+  - rule: answer tech news
+    steps:
+      - intent: ask_technology_news
+      - action: action_smart_query_handler
+
+  - rule: answer general wikipedia-like question
+    steps:
+      - intent: ask_general_question
+      - action: action_smart_query_handler
+
+  - rule: say bot
+    steps:
+      - intent: bot_challenge
+      - action: utter_iamabot

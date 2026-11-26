@@ -1,0 +1,92 @@
+version: "3.1"
+
+nlu:
+  - intent: greet
+    examples: |
+      - ನಮಸ್ಕಾರ
+      - ಹಾಯ್
+      - hello
+      - hi
+
+  - intent: goodbye
+    examples: |
+      - bye
+      - ವಿದಾಯ
+      - ಸರಿ ಹೋಗುತ್ತೇನೆ
+      - ಮತ್ತೆ ಸಿಗೋಣ
+
+  - intent: bot_challenge
+    examples: |
+      - are you a bot?
+      - ನೀವು ಬಾಟ್ ಆ?
+      - who made you?
+
+  # generic news
+  - intent: ask_news
+    examples: |
+      - news
+      - today's news
+      - latest news
+      - breaking news
+      - ಇತ್ತೀಚಿನ ಸುದ್ದಿ
+      - ಇಂದು ಏನು ಸುದ್ದಿ
+      - ನ್ಯೂಸ್ ಹೇಳು
+
+  # specifically Kannada word
+  - intent: ask_kannada_news
+    examples: |
+      - ಕನ್ನಡ ಸುದ್ದಿ
+      - ಇಂದು ಕನ್ನಡ ಸುದ್ದಿ
+      - ಕನ್ನಡದ ನ್ಯೂಸ್
+      - ಕನ್ನಡದಲ್ಲಿ ಸುದ್ದಿ ಹೇಳು
+
+  - intent: ask_sports_news
+    examples: |
+      - sports news
+      - cricket news
+      - today sports news
+      - ಕ್ರೀಡೆ ಸುದ್ದಿ
+      - ಕ್ರಿಕೆಟ್ ಸುದ್ದಿ
+      - IPL ಸುದ್ದಿ
+
+  - intent: ask_technology_news
+    examples: |
+      - tech news
+      - technology news
+      - today tech updates
+      - gadgets news
+      - AI news
+      - latest in technology
+      - today's technology headlines
+      - ತಂತ್ರಜ್ಞಾನ ಸುದ್ದಿ
+      - ತಂತ್ರಜ್ಞಾನ ನವೀಕರಣಗಳು
+      - ಇಂದಿನ ಟೆಕ್ ಸುದ್ದಿ
+
+
+
+  - intent: ask_business_news
+    examples: |
+      - business news
+      - finance news
+      - stock market news
+      - ವ್ಯಾಪಾರ ಸುದ್ದಿ
+      - ಆರ್ಥಿಕ ಸುದ್ದಿ
+
+  - intent: ask_technology_news
+    examples: |
+      - technology news
+      - tech news
+      - gadget news
+      - ತಂತ್ರಜ್ಞಾನ ಸುದ್ದಿ
+      - ಟೆಕ್ ನ್ಯೂಸ್
+
+  # catch-all for wiki questions
+  - intent: ask_general_question
+    examples: |
+      - who is virat kohli
+      - virat kohli
+      - ratan tata
+      - who is sundar pichai
+      - ಎಲೋನ್ ಮಸ್ಕ್ ಯಾರು
+      - ರತನ್ ಟಾಟಾ ಬಗ್ಗೆ ಹೇಳು
+      - ಭಾರತದಲ್ಲಿ ನವೀಕರಿಸಬಹುದಾದ ಶಕ್ತಿ

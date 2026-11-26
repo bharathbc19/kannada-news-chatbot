@@ -1,0 +1,14 @@
+version: "3.1"
+
+stories:
+  - story: Handle user information queries
+    steps:
+      - intent: ask_info
+      - action: action_smart_query_handler
+
+  - story: Greet and goodbye
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: goodbye
+      - action: utter_goodbye

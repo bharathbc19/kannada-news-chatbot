@@ -1,0 +1,11 @@
+{
+  "0": "ask_business_news",
+  "1": "ask_general_question",
+  "2": "ask_kannada_news",
+  "3": "ask_news",
+  "4": "ask_sports_news",
+  "5": "ask_technology_news",
+  "6": "bot_challenge",
+  "7": "goodbye",
+  "8": "greet"
+}
